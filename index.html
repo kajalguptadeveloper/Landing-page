@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>HDPE Product Landing Page</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#f7f7f7;
+  color:#111;
+  overflow-x:hidden;
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+.container{
+  width:100%;
+  max-width:1280px;
+  margin:auto;
+  padding:0 5%;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+  width:100%;
+  background:#fff;
+  border-bottom:1px solid #ddd;
+  position:sticky;
+  top:0;
+  z-index:999;
+}
+
+.navbar{
+  height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo{
+  width:150px;
+}
+
+.nav-links{
+  display:flex;
+  gap:35px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#111827;
+  font-size:14px;
+  font-weight:500;
+}
+
+.contact-btn{
+  padding:12px 20px;
+  background:#2d2dbf;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+}
+
+/* MOBILE MENU */
+
+.hamburger{
+  display:none;
+  font-size:30px;
+  cursor:pointer;
+}
+
+/* =========================
+   BREADCRUMB
+========================= */
+
+.breadcrumb{
+  margin-top:25px;
+  font-size:13px;
+  color:#666;
+}
+
+.breadcrumb span{
+  margin:0 8px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+  padding:35px 0 70px;
+}
+
+/* =========================
+   LEFT IMAGE SECTION
+========================= */
+
+.image-wrapper{
+  position:relative;
+}
+
+.main-image{
+  border-radius:20px;
+  overflow:hidden;
+  position:relative;
+}
+
+.main-image img{
+  height:520px;
+  object-fit:cover;
+}
+
+.arrow{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  width:45px;
+  height:45px;
+  border-radius:50%;
+  border:none;
+  background:#fff;
+  box-shadow:0 5px 12px rgba(0,0,0,0.15);
+  cursor:pointer;
+  font-size:22px;
+  z-index:10;
+}
+
+.left-arrow{
+  left:15px;
+}
+
+.right-arrow{
+  right:15px;
+}
+
+.tag{
+  position:absolute;
+  bottom:25px;
+  right:25px;
+  background:#7c3aed;
+  color:#fff;
+  padding:10px 16px;
+  border-radius:10px;
+  font-size:14px;
+  font-weight:600;
+}
+
+/* THUMBNAILS */
+
+.thumbnail-row{
+  display:flex;
+  gap:14px;
+  margin-top:20px;
+}
+
+.thumb{
+  width:75px;
+  height:75px;
+  background:#fff;
+  border-radius:12px;
+  overflow:hidden;
+  border:2px solid transparent;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.thumb img{
+  height:100%;
+  object-fit:cover;
+}
+
+.thumb.active{
+  border-color:#2d2dbf;
+}
+
+/* =========================
+   RIGHT CONTENT
+========================= */
+
+.badges{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-bottom:20px;
+}
+
+.badge{
+  background:#fff;
+  border:1px solid #ddd;
+  padding:8px 14px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:500;
+}
+
+.hero-content h1{
+  font-size:54px;
+  line-height:1.15;
+  margin-bottom:25px;
+  font-weight:700;
+  color:#111827;
+}
+
+.features{
+  list-style:none;
+  margin-bottom:30px;
+}
+
+.features li{
+  margin-bottom:12px;
+  font-size:15px;
+  color:#444;
+}
+
+.features li::before{
+  content:"•";
+  color:#2d2dbf;
+  font-weight:bold;
+  margin-right:10px;
+}
+
+/* PRICE CARD */
+
+.price-card{
+  background:#fff;
+  border:1px solid #ddd;
+  border-radius:14px;
+  padding:20px;
+  margin-bottom:28px;
+}
+
+.price-title{
+  font-size:13px;
+  color:#666;
+  margin-bottom:10px;
+}
+
+.price{
+  font-size:28px;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+.price-tags{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.price-tag{
+  background:#fff4dc;
+  color:#8a6200;
+  padding:8px 14px;
+  border-radius:8px;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* BUTTONS */
+
+.btn-group{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+
+.primary-btn{
+  flex:1;
+  min-width:220px;
+  padding:16px;
+  border:none;
+  border-radius:12px;
+  background:#2d2dbf;
+  color:#fff;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+.secondary-btn{
+  flex:1;
+  min-width:220px;
+  padding:16px;
+  border-radius:12px;
+  border:1px solid #2d2dbf;
+  background:#fff;
+  color:#2d2dbf;
+  font-size:15px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* =========================
+   BRANDS SECTION
+========================= */
+
+.brands{
+  padding:60px 0;
+  background:#fff;
+}
+
+.brands h4{
+  text-align:center;
+  color:#999;
+  margin-bottom:40px;
+  font-weight:500;
+}
+
+.brand-row{
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.brand{
+  flex:1;
+  min-width:140px;
+  text-align:center;
+  font-weight:700;
+  color:#222;
+}
+
+/* =========================
+   TECH SECTION
+========================= */
+
+.tech-section{
+  background:#0f172a;
+  padding:80px 5%;
+  color:#fff;
+  text-align:center;
+}
+
+.tech-section h2{
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:992px){
+
+  .hero{
+    grid-template-columns:1fr;
+  }
+
+  .hero-content h1{
+    font-size:44px;
+  }
+
+  .main-image img{
+    height:450px;
+  }
+
+  .brand-row{
+    justify-content:center;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .hamburger{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:72px;
+    right:-100%;
+    width:240px;
+    background:#111827;
+    flex-direction:column;
+    padding:30px;
+    transition:0.4s;
+    border-radius:12px;
+  }
+
+  .nav-links.active{
+    right:20px;
+  }
+
+  .nav-links a{
+    color:#fff;
+  }
+
+  .contact-btn{
+    display:none;
+  }
+
+  .hero-content h1{
+    font-size:36px;
+  }
+
+  .btn-group{
+    flex-direction:column;
+  }
+
+  .main-image img{
+    height:350px;
+  }
+
+  .tech-section h2{
+    font-size:30px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media(max-width:480px){
+
+  .hero-content h1{
+    font-size:30px;
+  }
+
+  .price{
+    font-size:24px;
+  }
+
+  .thumb{
+    width:60px;
+    height:60px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+  <div class="container navbar">
+
+    <img
+      class="logo"
+      src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Logo_TV_2015.png"
+      alt="Logo"
+    >
+
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#">About Us</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Industries</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <button class="contact-btn">
+      Contact Us
+    </button>
+
+  </div>
+
+</header>
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="container">
+
+  <div class="breadcrumb">
+    Products <span>></span> Two For One Twister
+  </div>
+
+  <div class="hero">
+
+    <!-- LEFT SIDE -->
+
+    <div class="image-wrapper">
+
+      <div class="main-image">
+
+        <button class="arrow left-arrow">
+          &#10094;
+        </button>
+
+        <img
+          id="mainImage"
+          src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1200"
+          alt=""
+        >
+
+        <button class="arrow right-arrow">
+          &#10095;
+        </button>
+
+        <div class="tag">
+          projectapp
+        </div>
+
+      </div>
+
+      <!-- THUMBNAILS -->
+
+      <div class="thumbnail-row">
+
+        <div class="thumb active">
+          <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=300">
+        </div>
+
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=300">
+        </div>
+
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=300">
+        </div>
+
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=300">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+
+    <div class="hero-content">
+
+      <div class="badges">
+
+        <div class="badge">ISO Certified</div>
+        <div class="badge">ISO Certified</div>
+        <div class="badge">CE Certified</div>
+
+      </div>
+
+      <h1>
+        Premium HDPE Pipes & Coils for Modern Infrastructure
+      </h1>
+
+      <ul class="features">
+        <li>Leak-Proof Fusion Joints</li>
+        <li>Chemical Resistance</li>
+        <li>50+ Year Service Life</li>
+        <li>Flexible Installation</li>
+        <li>Flexible Installation</li>
+      </ul>
+
+      <div class="price-card">
+
+        <div class="price-title">
+          Price Range
+        </div>
+
+        <div class="price">
+          ₹4,80,000 - 7,90,000
+        </div>
+
+        <div class="price-tags">
+
+          <div class="price-tag">
+            Shipping: 6-12 days
+          </div>
+
+          <div class="price-tag">
+            Returns if returned within 7 days
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="btn-group">
+
+        <button class="primary-btn">
+          Get Custom Quote
+        </button>
+
+        <button class="secondary-btn">
+          View Technical Specs
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     BRANDS
+========================= -->
+
+<section class="brands">
+
+  <div class="container">
+
+    <h4>
+      Trusted by Hundreds of Companies Globally
+    </h4>
+
+    <div class="brand-row">
+
+      <div class="brand">EUROFLEX</div>
+      <div class="brand">EUROFLEX</div>
+      <div class="brand">EUROFLEX</div>
+      <div class="brand">EUROFLEX</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     TECH SECTION
+========================= -->
+
+<section class="tech-section">
+
+  <h2>
+    Technical Specifications at a Glance
+  </h2>
+  <section class="specification-section">
+
+  <div class="container">
+
+    
+    <p class="specification-text">
+      Comprehensive performance data demonstrating our commitment
+      to quality and engineering excellence.
+    </p>
+
+    <div class="specification-table">
+
+      <div class="table-row table-head">
+        <div>PARAMETER</div>
+        <div>SPECIFICATION</div>
+      </div>
+
+      <div class="table-row">
+        <div>Pipe Diameter Range</div>
+        <div>20mm to 1600mm</div>
+      </div>
+
+      <div class="table-row">
+        <div>Pressure Ratings</div>
+        <div>PN 2.5, PN 4, PN 6, PN 8, PN 10</div>
+      </div>
+
+      <div class="table-row">
+        <div>Standard Dimension Ratio</div>
+        <div>SDR 33, SDR 26, SDR 21, SDR 17</div>
+      </div>
+
+      <div class="table-row">
+        <div>Operating Temperature</div>
+        <div>-40°C to +60°C</div>
+      </div>
+
+      <div class="table-row">
+        <div>Service Life</div>
+        <div>50+ Years</div>
+      </div>
+
+      <div class="table-row">
+        <div>Material Density</div>
+        <div>0.95 - 0.96 g/cm³</div>
+      </div>
+
+      <div class="table-row">
+        <div>Joint Type</div>
+        <div>Butt Fusion, Mechanical</div>
+      </div>
+
+      <div class="table-row">
+        <div>Country of Origin</div>
+        <div>🇮🇳 India</div>
+      </div>
+
+    </div>
+
+    <div class="download-btn-wrapper">
+
+      <button class="download-btn">
+        Download Full Technical Datasheet
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==
+
+</section>
+
+<script>
+
+/* =========================
+   MOBILE NAVIGATION
+========================= */
+
+const hamburger =
+document.getElementById("hamburger");
+
+const navLinks =
+document.getElementById("navLinks");
+
+hamburger.addEventListener("click",()=>{
+
+  navLinks.classList.toggle("active");
+
+});
+
+/* =========================
+   IMAGE GALLERY
+========================= */
+
+const thumbs =
+document.querySelectorAll(".thumb");
+
+const mainImage =
+document.getElementById("mainImage");
+
+thumbs.forEach((thumb)=>{
+
+  thumb.addEventListener("click",()=>{
+
+    document
+    .querySelector(".thumb.active")
+    .classList.remove("active");
+
+    thumb.classList.add("active");
+
+    const imageSrc =
+    thumb.querySelector("img").src;
+
+    mainImage.src = imageSrc;
+
+  });
+
+});
+<! =========================
+     TECHNICAL SPECIFICATIONS
+========================= -->
+
+
+
+<section class="features-section">
+
+  <div class="container">
+
+    <h2>
+      Built to Last. Engineered to Perform.
+    </h2>
+
+    <p class="features-description">
+      From bulk bags to technical threads, Meera delivers precision
+      solutions for every stage of your packaging process.
+    </p>
+
+    <div class="feature-grid">
+
+      <!-- CARD 1 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">⚗️</div>
+
+        <h3>
+          Superior Chemical Resistance
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">🧪</div>
+
+        <h3>
+          Exceptional Flexibility & Durability
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">📦</div>
+
+        <h3>
+          Leak-Proof Fusion Welding
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+      <!-- CARD 4 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">⚙️</div>
+
+        <h3>
+          Cost-Effective Long-Term Solution
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+      <!-- CARD 5 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">🌱</div>
+
+        <h3>
+          Environmentally Sustainable
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+      <!-- CARD 6 -->
+
+      <div class="feature-card">
+
+        <div class="feature-icon">✔️</div>
+
+        <h3>
+          Certified Quality Assurance
+        </h3>
+
+        <p>
+          HDPE pipes resist a wide range of chemicals,
+          acids, and alkalis.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="quote-btn-wrapper">
+
+      <button class="quote-btn">
+        Request a Quote
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- =========================
+     FAQ SECTION
+========================= -->
+
+<section class="faq-section">
+
+  <div class="container">
+
+    <h2>
+      Frequently Asked Questions
+    </h2>
+
+    <div class="faq-container">
+
+      <!-- FAQ ITEM -->
+
+      <div class="faq-item active">
+
+        <div class="faq-question">
+
+          <span>
+            What is the purpose of a laser cutter for sheet metal?
+          </span>
+
+          <span class="faq-icon">−</span>
+
+        </div>
+
+        <div class="faq-answer">
+
+          It is designed to cut various types of sheet metal with precision,
+          allowing intricate designs and shapes.
+
+        </div>
+
+      </div>
+
+      <!-- FAQ ITEM -->
+
+      <div class="faq-item">
+
+        <div class="faq-question">
+
+          <span>
+            What are the benefits of using aluminum tubing?
+          </span>
+
+          <span class="faq-icon">+</span>
+
+        </div>
+
+        <div class="faq-answer">
+
+          Aluminum tubing is lightweight, corrosion resistant,
+          and highly durable.
+
+        </div>
+
+      </div>
+
+      <!-- FAQ ITEM -->
+
+      <div class="faq-item">
+
+        <div class="faq-question">
+
+          <span>
+            How is aluminum tubing produced?
+          </span>
+
+          <span class="faq-icon">+</span>
+
+        </div>
+
+        <div class="faq-answer">
+
+          It is produced through extrusion and forming processes.
+
+        </div>
+
+      </div>
+
+      <!-- FAQ ITEM -->
+
+      <div class="faq-item">
+
+        <div class="faq-question">
+
+          <span>
+            What are the common applications of aluminum tubing?
+          </span>
+
+          <span class="faq-icon">+</span>
+
+        </div>
+
+        <div class="faq-answer">
+
+          Commonly used in automotive, aerospace,
+          construction, and industrial applications.
+
+        </div>
+
+      </div>
+
+      <!-- FAQ ITEM -->
+
+      <div class="faq-item">
+
+        <div class="faq-question">
+
+          <span>
+            Can aluminum tubing be customized?
+          </span>
+
+          <span class="faq-icon">+</span>
+
+        </div>
+
+        <div class="faq-answer">
+
+          Yes, aluminum tubing can be customized in size,
+          thickness, and finish.
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  
+
+</section>
+
+
+
+<style>
+
+/* =========================
+   TECHNICAL SECTION
+========================= */
+
+.specification-section{
+  background:#0f172a;
+  padding:80px 0;
+  color:#fff;
+}
+
+.specification-section h2{
+  font-size:44px;
+  margin-bottom:18px;
+}
+
+.specification-text{
+  color:#cbd5e1;
+  margin-bottom:40px;
+  max-width:700px;
+  justify-content:center;
+  margin-right:100px;
+  
+}
+.specification-section p{
+  width:70%;
+  margin: 30px auto;
+  margin-bottom: 25px;
+  margin-top: -8%;
+
+}
+
+.specification-table{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  border-radius:16px;
+  overflow:hidden;
+}
+
+.table-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  padding:18px 24px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.table-head{
+  background:rgba(255,255,255,0.08);
+  font-weight:600;
+}
+
+.download-btn-wrapper{
+  text-align:center;
+  margin-top:40px;
+}
+
+.download-btn{
+  padding:15px 28px;
+  border:1px solid rgba(255,255,255,0.3);
+  background:transparent;
+  color:#fff;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+/* =========================
+   FEATURES SECTION
+========================= */
+
+.features-section{
+  background:#f8f8f8;
+  padding:90px 0;
+}
+
+.features-section h2{
+  font-size:46px;
+  margin-bottom:18px;
+  color:#111827;
+}
+
+.features-description{
+  color:#6b7280;
+  margin-bottom:50px;
+  max-width:700px;
+}
+
+.feature-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+
+.feature-card{
+  background:#fff;
+  border:1px solid #e5e7eb;
+  border-radius:16px;
+  padding:28px;
+  transition:0.3s;
+}
+
+.feature-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.feature-icon{
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.feature-card h3{
+  font-size:20px;
+  margin-bottom:14px;
+}
+
+.feature-card p{
+  color:#6b7280;
+  line-height:1.7;
+}
+
+.quote-btn-wrapper{
+  text-align:center;
+  margin-top:50px;
+}
+
+.quote-btn{
+  padding:16px 32px;
+  background:#2d2dbf;
+  color:#fff;
+  border:none;
+  border-radius:12px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* =========================
+   FAQ SECTION
+========================= */
+
+.faq-section{
+  background:#fff;
+  padding:90px 0;
+}
+
+.faq-section h2{
+  font-size:42px;
+  margin-bottom:40px;
+  color:#111827;
+}
+
+.faq-container{
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+}
+
+.faq-item{
+  border:1px solid #e5e7eb;
+  border-radius:14px;
+  overflow:hidden;
+}
+
+.faq-question{
+  padding:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  background:#fff;
+  font-weight:500;
+}
+
+.faq-answer{
+  display:none;
+  padding:0 22px 22px;
+  color:#6b7280;
+  line-height:1.7;
+}
+
+.faq-item.active .faq-answer{
+  display:block;
+}
+
+.faq-icon{
+  font-size:20px;
+  color:#2d2dbf;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:992px){
+
+  .feature-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .specification-section h2,
+  .features-section h2,
+  .faq-section h2{
+    font-size:36px;
+  }
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+  .feature-grid{
+    grid-template-columns:1fr;
+  }
+
+  .table-row{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .specification-section h2,
+  .features-section h2,
+  .faq-section h2{
+    font-size:30px;
+  }
+
+  .faq-question{
+    font-size:14px;
+  }
+
+}
+
+</style>
+
+<script>
+
+/* =========================
+   FAQ ACCORDION
+========================= */
+
+const faqItems =
+document.querySelectorAll(".faq-item");
+
+faqItems.forEach((item)=>{
+
+  const question =
+  item.querySelector(".faq-question");
+
+  question.addEventListener("click",()=>{
+
+    faqItems.forEach((faq)=>{
+
+      if(faq !== item){
+
+        faq.classList.remove("active");
+
+        faq.querySelector(".faq-icon").innerHTML = "+";
+
+      }
+
+    });
+
+    item.classList.toggle("active");
+
+    const icon =
+    item.querySelector(".faq-icon");
+
+    if(item.classList.contains("active")){
+      icon.innerHTML = "−";
+    }
+    else{
+      icon.innerHTML = "+";
+    }
+
+  });
+
+});
+
+
+
+</script>
+
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,468 @@
+<!-- ========================================= -->
+<!-- ADD THIS COMPLETE SECTION BEFORE FOOTER -->
+<!-- ========================================= -->
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-wrapper">
+
+            <div class="faq-item active">
+                <button class="faq-question">
+                    What is the purpose of a laser cutter for sheet metal?
+                    <span>⌃</span>
+                </button>
+
+                <div class="faq-answer">
+                    It is designed to cut various types of sheet metal with precision, allowing for intricate designs and shapes that are essential in manufacturing.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What are the benefits of using aluminum tubing in manufacturing?
+                    <span>⌄</span>
+                </button>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How is aluminum tubing produced?
+                    <span>⌄</span>
+                </button>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What are the common applications of aluminum tubing?
+                    <span>⌄</span>
+                </button>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can aluminum tubing be customized?
+                    <span>⌄</span>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="catalogue-box">
+
+            <div>
+                <h3>Want us to email the entire catalogue?</h3>
+                <p>Enter your email and an expert will share the catalogue with you.</p>
+            </div>
+
+            <form class="catalogue-form">
+                <input type="email" placeholder="Email Address">
+                <button type="submit">Request Catalogue</button>
+            </form>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- APPLICATION SECTION -->
+<section class="applications-section">
+
+    <div class="container">
+
+        <div class="section-top">
+
+            <div>
+                <h2>Versatile Applications Across Industries</h2>
+
+                <p>
+                    From technical textiles to packaging materials, our precision-engineered machinery delivers superior performance across diverse applications.
+                </p>
+            </div>
+
+            <div class="slider-buttons">
+                <button>←</button>
+                <button>→</button>
+            </div>
+
+        </div>
+
+        <div class="application-cards">
+
+            <div class="application-card">
+
+                <img src="images/application1.jpg" alt="">
+
+                <div class="overlay"></div>
+
+                <div class="card-content">
+                    <h3>Fishnet Manufacturing</h3>
+
+                    <p>
+                        High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="application-card">
+
+                <img src="images/application1.jpg" alt="">
+
+                <div class="overlay"></div>
+
+                <div class="card-content">
+                    <h3>Fishnet Manufacturing</h3>
+
+                    <p>
+                        High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="application-card">
+
+                <img src="images/application1.jpg" alt="">
+
+                <div class="overlay"></div>
+
+                <div class="card-content">
+                    <h3>Fishnet Manufacturing</h3>
+
+                    <p>
+                        High-performance twisting solutions for packaging yarn, strapping materials, and reinforcement threads used in modern packaging applications.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROCESS SECTION -->
+<section class="manufacturing-section">
+
+    <div class="container">
+
+        <div class="section-header center">
+
+            <h2>Advanced HDPE Pipe Manufacturing Process</h2>
+
+            <p>
+                Our state-of-the-art extrusion technology ensures consistent quality, optimal material properties, and dimensional accuracy in every pipe we manufacture.
+            </p>
+
+        </div>
+
+        <div class="process-box">
+
+            <div class="process-tabs">
+                <button class="active">Raw Material</button>
+                <button>Extrusion</button>
+                <button>Cooling</button>
+                <button>Sizing</button>
+                <button>Quality Control</button>
+                <button>Marking</button>
+                <button>Cutting</button>
+                <button>Packaging</button>
+            </div>
+
+            <div class="process-content">
+
+                <div class="process-text">
+
+                    <h3>High-Grade Raw Material Selection</h3>
+
+                    <p>
+                        Vacuum sizing tanks ensure precise outer diameter while internal pressure maintains perfect roundness and wall thickness uniformity.
+                    </p>
+
+                    <ul>
+                        <li>PE100 grade material</li>
+                        <li>Optimal molecular weight distribution</li>
+                    </ul>
+
+                </div>
+
+                <div class="process-image">
+                    <img src="images/process.jpg" alt="">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIAL SECTION -->
+<section class="testimonial-section">
+
+    <div class="container">
+
+        <div class="section-header center">
+
+            <h2>Trusted Performance. Proven Results</h2>
+
+            <p>
+                From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile manufacturing.
+            </p>
+
+        </div>
+
+        <div class="testimonial-slider">
+
+            <div class="testimonial-card">
+
+                <div class="quote">“</div>
+
+                <h3>Excellent support for specialized applications.</h3>
+
+                <p>
+                    The durability and performance of Meera’s fishnet processing equipment has significantly improved our marine product quality.
+                </p>
+
+                <div class="testimonial-user">
+
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Carlos Mendoza</h4>
+                        <span>Operations Manager</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="quote">“</div>
+
+                <h3>Excellent support for specialized applications.</h3>
+
+                <p>
+                    The durability and performance of Meera’s fishnet processing equipment has significantly improved our marine product quality.
+                </p>
+
+                <div class="testimonial-user">
+
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Carlos Mendoza</h4>
+                        <span>Operations Manager</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <div class="quote">“</div>
+
+                <h3>Proven solutions we can rely on.</h3>
+
+                <p>
+                    For our packaging material operations, the precision and automation capabilities have exceeded expectations.
+                </p>
+
+                <div class="testimonial-user">
+
+                    <div class="avatar"></div>
+
+                    <div>
+                        <h4>Carlos Mendoza</h4>
+                        <span>Operations Manager</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SOLUTION SECTION -->
+<section class="solutions-section">
+
+    <div class="container">
+
+        <div class="section-header center">
+
+            <h2>Complete Piping Solutions Portfolio</h2>
+
+            <p>
+                From innovative Two-For-One Twisters to specialized heat setting machines, we deliver complete solutions for modern textile manufacturing.
+            </p>
+
+        </div>
+
+        <div class="solutions-grid">
+
+            <div class="solution-card">
+
+                <h3>HDPE Fittings & Accessories</h3>
+
+                <p>
+                    Complete range of electrofusion and butt fusion fittings, including elbows, tees, reducers, and couplers.
+                </p>
+
+                <img src="images/solution1.jpg" alt="">
+
+                <button>Learn More</button>
+
+            </div>
+
+            <div class="solution-card">
+
+                <h3>Professional Installation Services</h3>
+
+                <p>
+                    Expert installation and fusion welding services ensuring optimal system performance.
+                </p>
+
+                <img src="images/solution2.jpg" alt="">
+
+                <button>Learn More</button>
+
+            </div>
+
+            <div class="solution-card">
+
+                <h3>PE-RT Heating Pipes</h3>
+
+                <p>
+                    Polyethylene of Raised Temperature resistance pipes ideal for underfloor heating.
+                </p>
+
+                <img src="images/solution3.jpg" alt="">
+
+                <button>Learn More</button>
+
+            </div>
+
+        </div>
+
+        <div class="expert-box">
+
+            <div>
+                <h3>Didn't find what you're looking for?</h3>
+
+                <p>
+                    Talk to our experts for custom solutions and tailored guidance.
+                </p>
+            </div>
+
+            <button>Talk to an Expert</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- RESOURCES SECTION -->
+<section class="resources-section">
+
+    <div class="container">
+
+        <div class="section-header center">
+
+            <h2>Resources & Downloads</h2>
+
+            <p>
+                Get all the technical documentation and resources you need to make informed decisions.
+            </p>
+
+        </div>
+
+        <div class="resource-table">
+
+            <div class="resource-row">
+                <span>HDPE Pipe Installation Manual (PDF)</span>
+                <a href="#">Download PDF ↓</a>
+            </div>
+
+            <div class="resource-row">
+                <span>Maintenance & Inspection Handbook (PDF)</span>
+                <a href="#">Download PDF ↓</a>
+            </div>
+
+            <div class="resource-row">
+                <span>Engineering Specifications Sheet (PDF)</span>
+                <a href="#">Download PDF ↓</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT CTA -->
+<section class="contact-cta">
+
+    <div class="container">
+
+        <div class="cta-wrapper">
+
+            <div class="cta-left">
+
+                <h2>Ready to Transform Your Textile Manufacturing?</h2>
+
+                <p>
+                    Get a personalized consultation and quote for machinery solutions tailored to your production requirements.
+                </p>
+
+            </div>
+
+            <div class="cta-form-box">
+
+                <h3>Contact Us Today</h3>
+
+                <form>
+
+                    <input type="text" placeholder="Full Name">
+
+                    <input type="text" placeholder="Company Name">
+
+                    <input type="email" placeholder="Email Address">
+
+                    <div class="phone-field">
+
+                        <select>
+                            <option>+91</option>
+                        </select>
+
+                        <input type="text" placeholder="7030328618">
+
+                    </div>
+
+                    <button type="submit">
+                        Request Custom Quote
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
